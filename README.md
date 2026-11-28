@@ -18,7 +18,6 @@ Strict tenant isolation · Exactly-once billing semantics · Cryptographically v
 | **Working branch** | `backend` |
 | **Stack** | Node.js, Express.js, MongoDB, Mongoose, Redis, JWT, RSA-256 |
 | **Duration** | 4-week implementation plan with a mid-project and a final review |
-| **Document status** | Living roadmap. Update as implementation decisions are finalized. |
 
 ---
 
@@ -112,7 +111,7 @@ The backend developer owns the server-side implementation.
 ```text
 Client / Frontend
        |
-       v
+       8
 Express API Gateway
        |-- Request validation
        |-- RSA-256 signature verification (where required)
@@ -194,7 +193,7 @@ backend/
 └── README.md
 ```
 
-In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreement.
+In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreements.
 
 ---
 
