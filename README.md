@@ -268,19 +268,6 @@ The tasks below translate the four-week project milestones into practical develo
 > **Important:** Redis locks alone do not guarantee exactly-once billing. Combine them with database uniqueness and transaction-safe idempotency. MongoDB multi-document transactions require a replica set or supported sharded cluster, so verify the development environment early.
 
 ---
-
-### Mid-Project Review: Isolation Audit
-
-The project requires an isolation audit and mock trace tests showing fast database switching under load.
-
-- [ ] Present the tenant routing and connection architecture
-- [ ] Demonstrate that two tenants remain isolated
-- [ ] Show connection selection and switching traces under load
-- [ ] Demonstrate duplicate-request protection
-- [ ] Demonstrate a failed transaction and its rollback
-- [ ] Record test setup, results, and open issues
-- [ ] Review findings with the mentor and team, then update the plan
-
 ---
 
 ### Week 3: Analytics Pipeline
