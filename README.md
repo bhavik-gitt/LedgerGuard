@@ -298,7 +298,7 @@ A four-week implementation plan with two formal reviews.
 
 ---
 
-## Quality Targets
+## Quality Targets:
 
 These are goals to be validated through testing, not results already achieved.
 
@@ -317,7 +317,7 @@ Performance reports should include the test environment, dataset size, workload,
 
 ## Project Status
 
-Update each status only after implementation **and** verification are complete.
+Update each status only after implementation **and** verification are complete..!
 
 | Component | Status |
 |---|---|
@@ -341,3 +341,4 @@ Update each status only after implementation **and** verification are complete.
 3. **Tenant architecture.** The specification calls for runtime provisioning and switching of isolated MongoDB clusters. The tenant registry, connection lifecycle, and infrastructure topology will be finalized during implementation.
 4. **Exactly-once behavior.** Redis locks, unique constraints, and MongoDB transactions serve different purposes. The final implementation must combine them carefully and test concurrent retries and failure cases.
 5. **Performance.** The query-time goal must be measured in the target environment and must not be described as achieved until benchmark evidence exists.
+
