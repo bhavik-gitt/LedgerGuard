@@ -2,7 +2,7 @@
 
 # 🛡️ LedgerGuard
 
-### Multi-Tenant, Idempotent Billing Engine for Enterprise SaaS
+### Multi-Tenant, Idempotent Billing Engine for Enterprise SaaS.
 
 Strict tenant isolation · Exactly-once billing semantics · Cryptographically verified requests · Tenant-scoped analytics
 
@@ -40,7 +40,6 @@ Strict tenant isolation · Exactly-once billing semantics · Cryptographically v
 15. [Working Principles](#15-working-principles)
 16. [Progress Tracker](#16-progress-tracker)
 17. [Scope Notes and Open Decisions](#17-scope-notes-and-open-decisions)
-18. [Reference Documents](#18-reference-documents)
 
 ---
 
