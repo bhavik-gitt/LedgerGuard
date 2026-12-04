@@ -2,7 +2,7 @@
 
 # 🛡️ LedgerGuard
 
-### Multi-Tenant, Idempotent Billing Engine for Enterprise SaaS
+### Multi-Tenant, Idempotent Billing Engine for Enterprise SaaS.
 
 Strict tenant isolation · Exactly-once billing semantics · Cryptographically verified requests · Tenant-scoped analytics
 
@@ -120,7 +120,7 @@ When Company A and Company B use LedgerGuard at the same time:
 5. MongoDB performs the related ledger writes inside a transaction. It commits on success and aborts on failure, so no partial writes remain.
 6. Each organization's dashboard retrieves only its own analytics.
 
-A repeated request for the same logical billing event never creates a second billing operation.
+A repeated request for the same logical billing event never creates a second billing operation...
 
 ---
 
