@@ -192,7 +192,7 @@ backend/
 └── README.md
 ```
 
-In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreements.
+In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreements
 
 ---
 
@@ -200,7 +200,7 @@ In a monorepo, keep the backend inside the agreed directory and do not move or r
 
 The tasks below translate the four-week project milestones into practical development steps.
 
-### Week 1: API Gateway and Dynamic Tenant Provisioning
+### Week 1: API Gateway and Dynamic Tenant Provisioning.
 
 **Milestone:** Build the API gateway for JWT decoding and implement runtime Mongoose connection switching for isolated tenant databases.
 
@@ -234,7 +234,7 @@ The tasks below translate the four-week project milestones into practical develo
 
 ---
 
-### Week 2: Idempotent Ledger and Transaction Safety
+### Week 2: Idempotent Ledger and Transaction Safety.
 
 **Milestone:** Structure Redis distributed locks and unique event IDs, and wrap ledger logic in MongoDB multi-document transactions.
 
@@ -269,7 +269,7 @@ The tasks below translate the four-week project milestones into practical develo
 ---
 ---
 
-### Week 3: Analytics Pipeline
+### Week 3: Analytics Pipeline.
 
 **Milestone:** Design MongoDB aggregation queries that return usage and cost metrics over historical time scopes.
 
@@ -298,7 +298,7 @@ The tasks below translate the four-week project milestones into practical develo
 
 ---
 
-### Week 4: RSA-256 Security, Trace Logging, Testing, and Deployment
+### Week 4: RSA-256 Security, Trace Logging, Testing, and Deployment.
 
 **Milestone:** Lock endpoints with RSA-256 validation, conduct end-to-end trace logging, and prepare a secure deployment.
 
