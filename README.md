@@ -36,10 +36,10 @@ Strict tenant isolation · Exactly-once billing semantics · Cryptographically v
 11. [Git Workflow](#11-git-workflow)
 12. [Local Setup](#12-local-setup)
 13. [Frontend Integration](#13-frontend-integration)
-14. [Deliverables and Review Preparation](#14-deliverables-and-review-preparation)
+14. [Deliverables and Review Preparation](#14-deliverables-and-review-preparations)
 15. [Working Principles](#15-working-principles)
 16. [Progress Tracker](#16-progress-tracker)
-17. [Scope Notes and Open Decisions](#17-scope-notes-and-open-decisions)
+17. [Scope Notes and Open Decisions](#17-scope-notes-and-open-decision)
 
 ---
 
