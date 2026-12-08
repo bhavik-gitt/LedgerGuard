@@ -58,13 +58,13 @@ LedgerGuard is a multi-tenant billing backend. It keeps each organization's data
 7. Validate request authenticity using RSA-256 asymmetric cryptography.
 8. Expose documented REST APIs that support the frontend dashboard.
 
-### Primary use case
+### Primary use cases
 
 Company A and Company B use LedgerGuard at the same time. The API gateway identifies each organization from a verified JWT and routes the request to that organization's isolated database. If a billing request is retried or a network timeout occurs, idempotency controls, Redis locks, and MongoDB transactions prevent duplicate charges and inconsistent ledger records.
 
 ---
 
-## 2. Ownership and Responsibilities
+## 2. Ownership & Responsibilities
 
 The backend developer owns the server-side implementation.
 
