@@ -192,7 +192,7 @@ backend/
 └── README.md
 ```
 
-In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreements
+In a monorepo, keep the backend inside the agreed directory and do not move or rename shared files without team agreements...
 
 ---
 
@@ -202,7 +202,7 @@ The tasks below translate the four-week project milestones into practical develo
 
 ### Week 1: API Gateway and Dynamic Tenant Provisioning.
 
-**Milestone:** Build the API gateway for JWT decoding and implement runtime Mongoose connection switching for isolated tenant databases.
+**Milestone:** Build the API gateway for JWT decoding and implement runtime Mongoose connection switching for isolated tenant databases
 
 **Tasks**
 
