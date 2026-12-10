@@ -333,17 +333,17 @@ The tasks below translate the four-week project milestones into practical develo
 
 ## 7. Proposed API Contract
 
-The project brief does not prescribe endpoint names or schemas. The following is a **starting proposal** to agree with the team before implementation.
+The project brief does not prescribe endpoint names or schemas. The following is a **starting proposals** to agree with the team before implementation.
 
 | Method | Endpoint | Purpose |
 |---|---|---|
 | GET | `/api/health` | Check server health |
-| GET | `/api/auth/me` | Return the authenticated user and tenant context |
-| POST | `/api/ledger/entries` | Submit a billing or ledger operation with an idempotency key |
-| GET | `/api/ledger/entries` | List the authenticated tenant's ledger entries |
-| GET | `/api/ledger/entries/:id` | Retrieve one tenant-scoped ledger entry |
-| GET | `/api/analytics/usage` | Return usage metrics for an agreed time range |
-| GET | `/api/analytics/costs` | Return cost metrics for an agreed time range |
+| GET | `/api/auth/me` | Return the authenticated user and tenant context. |
+| POST | `/api/ledger/entries` | Submit a billing or ledger operation with an idempotency key. |
+| GET | `/api/ledger/entries` | List the authenticated tenant's ledger entries. |
+| GET | `/api/ledger/entries/:id` | Retrieve one tenant-scoped ledger entry. |
+| GET | `/api/analytics/usage` | Return usage metrics for an agreed time range. |
+| GET | `/api/analytics/costs` | Return cost metrics for an agreed time range. |
 
 ### Design rules
 
