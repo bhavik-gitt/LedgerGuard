@@ -300,7 +300,7 @@ The tasks below translate the four-week project milestones into practical develo
 
 ### Week 4: RSA-256 Security, Trace Logging, Testing, and Deployment.
 
-**Milestone:** Lock endpoints with RSA-256 validation, conduct end-to-end trace logging, and prepare a secure deployment.
+**Milestone:** Lock endpoints with RSA-256 validation, conduct end-to-end trace logging, and prepare a secure deployments.
 
 **Tasks**
 
@@ -314,7 +314,7 @@ The tasks below translate the four-week project milestones into practical develo
 - [ ] Add request and trace identifiers for debugging
 - [ ] Complete unit and integration tests with Jest and Supertest
 - [ ] Test rollback, duplicate requests, and cross-tenant access
-- [ ] Prepare environment variables and deployment configuration
+- [ ] Prepare environment variables and deployment configurations
 - [ ] Document setup, APIs, test commands, and known limitations
 - [ ] Prepare the final backend demonstration
 
