@@ -60,7 +60,7 @@ LedgerGuard is a multi-tenant billing backend. It keeps each organization's data
 
 ### Primary use cases
 
-Company A and Company B use LedgerGuard at the same time. The API gateway identifies each organization from a verified JWT and routes the request to that organization's isolated database. If a billing request is retried or a network timeout occurs, idempotency controls, Redis locks, and MongoDB transactions prevent duplicate charges and inconsistent ledger records.
+Company A and Company B use LedgerGuard at the same time. The API gateway identifies each organization from a verified JWT and routes the requests to that organization's isolated database. If a billing request is retried or a network timeout occurs, idempotency controls, Redis locks, and MongoDB transactions prevent duplicate charges and inconsistent ledger records.
 
 ---
 
@@ -72,7 +72,7 @@ The backend developer owns the server-side implementation.
 |---|---|
 | **API Gateway** | Build Express middleware and routes that authenticate requests and identify tenants |
 | **Authentication** | Verify JWTs and enforce authorization on protected endpoints |
-| **Tenant Database Pool** | Create, cache, select, and safely manage tenant-specific Mongoose connections |
+| **Tenant Database Pool** | Create, cache, select, and safely manages tenant-specific Mongoose connections |
 | **Billing Ledger** | Store billing events and ledger entries with reliable transaction handling |
 | **Idempotency** | Detect repeated requests using unique event or request IDs |
 | **Redis Locks** | Prevent conflicting operations from running simultaneously where required |
