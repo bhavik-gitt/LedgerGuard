@@ -586,7 +586,7 @@ Share API examples and endpoint changes early, and never change response fields 
 ### Mid-project review: be ready to explain
 
 1. How the API identifies a tenant
-2. How requests select the correct database connection
+2. How requests select the correct database connections
 3. How isolation is enforced
 4. How duplicate requests are detected
 5. How Redis locks and MongoDB transactions work together
@@ -648,7 +648,7 @@ Update as work is completed.
 
 The project specification defines the main backend modules and four-week milestones. It does **not** specify the items below, so each is an open decision to settle with the mentor and team.
 
-| Open decision | Notes |
+| Open decision | Note |
 |---|---|
 | API routes and schemas | Section 7 is a proposal only |
 | JWT claims | Issuer, audience, tenant claim, expiry |
